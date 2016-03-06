@@ -1,2 +1,3 @@
 - [Thinking Geek - Arm Assembler Raspberry Pi](http://thinkingeek.com)
+  - [Chapters](thinkinggeek-chapters)
 - [Info Center Arm](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0588b/Cihihggj.html)
